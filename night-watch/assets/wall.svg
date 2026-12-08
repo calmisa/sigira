@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+<defs>
+ <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#777078"/><stop offset=".42" stop-color="#514c55"/><stop offset="1" stop-color="#292a32"/></linearGradient>
+ <linearGradient id="edge" x2="1" y2="0"><stop stop-color="#aaa0a0" stop-opacity=".35"/><stop offset=".5" stop-color="#24232b" stop-opacity=".05"/><stop offset="1" stop-color="#11131b" stop-opacity=".55"/></linearGradient>
+ <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="12"/><feColorMatrix values=".35 0 0 0 .1 .35 0 0 0 .09 .35 0 0 0 .1 0 0 0 .24 0"/></filter>
+</defs>
+<!-- A modular stretch of old, damp English castle masonry; transparent outside silhouette -->
+<path d="M12 205L150 178 292 198 430 174 570 197 712 174 850 198 995 177 1188 205V786H12Z" fill="url(#stone)" stroke="#17171e" stroke-width="12" stroke-linejoin="round"/>
+<g fill="#68616a" stroke="#26252d" stroke-width="7">
+ <path d="M18 224L151 198 287 216 280 333 20 345Z"/>
+ <path d="M300 216L430 193 563 215 560 333 292 333Z"/>
+ <path d="M578 215L712 193 846 216 840 333 570 333Z"/>
+ <path d="M860 215L995 196 1180 224 1180 345 850 333Z"/>
+ <path d="M18 355L280 345 276 472 18 486Z"/>
+ <path d="M292 345L560 345 557 475 286 472Z"/>
+ <path d="M570 345L840 345 836 475 565 475Z"/>
+ <path d="M850 345L1180 355 1180 486 845 472Z"/>
+ <path d="M18 498L275 486 272 625 18 635Z"/>
+ <path d="M290 486L555 487 552 625 283 625Z"/>
+ <path d="M568 487L836 487 833 625 560 625Z"/>
+ <path d="M848 486L1180 498 1180 635 842 625Z"/>
+ <path d="M18 647L272 635 270 778 18 778Z"/>
+ <path d="M286 635L552 635 550 778 280 778Z"/>
+ <path d="M560 635L833 635 830 778 555 778Z"/>
+ <path d="M842 635L1180 647 1180 778 838 778Z"/>
+</g>
+<g fill="none" stroke="#17171e" stroke-width="5" opacity=".8">
+ <path d="M22 343L278 332M294 334L558 334M572 334L838 334M852 334L1178 345"/>
+ <path d="M21 485L274 472M289 472L553 475M567 475L834 475M847 472L1178 486"/>
+ <path d="M21 635L270 625M285 625L550 625M563 625L831 625M844 625L1178 635"/>
+</g>
+<g fill="none" stroke="#aaa0a0" stroke-width="4" opacity=".35">
+ <path d="M42 242l42-9 13 5-30 12m94-24l20-4 18 7m-160 99l29-5 10 5"/>
+ <path d="M328 245l33-6 10 4-25 13m102-27l17-2m-140 90l24-4 12 4"/>
+ <path d="M610 244l28-5 14 4-19 12m112-23l21-4 15 7m-156 87l26-4"/>
+ <path d="M892 246l42-7 12 4-25 12m115-27l28 6m-165 96l28-4"/>
+ <path d="M55 400l34-5 9 4-25 13m140-22l22-4m-172 78l28-3"/>
+ <path d="M330 402l29-7 12 5-21 11m132-19l20 5m-150 69l32-4"/>
+ <path d="M600 402l40-6 9 5-29 12m115-19l20 5m-150 67l24-3"/>
+ <path d="M890 401l34-5 12 5-24 10m130-20l24 5m-164 69l27-4"/>
+</g>
+<g fill="#343a32" opacity=".72">
+ <path d="M45 333q12-25 34-18q15 9 27-4q-2 27-28 31zM402 472q14-26 35-17q16 8 28-5q-2 28-30 33zM1000 625q12-25 32-17q15 8 29-5q-1 27-30 32z"/>
+</g>
+<path d="M12 205L150 178 292 198 430 174 570 197 712 174 850 198 995 177 1188 205V786H12Z" fill="url(#edge)"/>
+<path d="M12 205L150 178 292 198 430 174 570 197 712 174 850 198 995 177 1188 205V786H12Z" filter="url(#rough)" opacity=".34"/>
+</svg>
